@@ -19,7 +19,7 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/madhav-sharma-26b60916b",
   linkedinLabel: "madhav-sharma",
   resume: "/resume.pdf",
-  photo: "/madhav.jpg",
+  photo: "/madhav.jpeg",
   openToWork: true,
   openToWorkText: "Open to full stack, Node.js and React roles",
 
